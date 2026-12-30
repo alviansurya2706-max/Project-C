@@ -1,0 +1,33 @@
+{
+  "version": "2.0.2",
+  "gateway_port": 8190,
+  "game_port": 8191,
+  "host": "127.0.0.1",
+  "description": "Durango Custom Server - HTTP Gateway on 8190, TCP Game on 8191",
+  "admin_endpoint": "http://127.0.0.1:8190/health",
+  "endpoints": {
+    "knock": "http://127.0.0.1:8190/knock",
+    "sessions": "http://127.0.0.1:8190/sessions",
+    "entry": "http://127.0.0.1:8190/entry",
+    "players": "http://127.0.0.1:8190/players",
+    "accounts": "http://127.0.0.1:8190/accounts",
+    "admin_who": "http://127.0.0.1:8190/admin/who",
+    "admin_economy": "http://127.0.0.1:8190/admin/economy"
+  },
+  "auth": {
+    "require_token": true,
+    "admin_token_env": "DURANGO_ADMIN_TOKEN",
+    "description": "Gunakan ?token=... atau header X-Admin-Token untuk endpoint admin"
+  },
+  "ports_require_lan": {
+    "gateway_8190": {
+      "description": "HTTP Gateway port - butuh netsh http add urlacl url=http://*:8190/ user=Everyone untuk akses LAN",
+      "require_admin": true,
+      "admin_note": "Jalankan CMD/Powershell sebagai Administrator sekali untuk akses jaringan luar loopback"
+    },
+    "game_8191": {
+      "description": "TCP Game port - standar untuk koneksi game aktif",
+      "require_admin": false
+    }
+  }
+}

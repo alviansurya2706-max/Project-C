@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-30T14:20:21.533Z",
+  "project": "DurangoPrivate",
+  "session": "006dcb44",
+  "headline": "Modify Durango Wild Lands APK for private server use by updating package/app names and resolving installation errors.",
+  "summary": "Patched AndroidManifest.xml, resources.arsc, and classes.dex. Resolved 'cannot parse package' error by recompiling smali with new package references. Signed with debug.keystore. Uploaded to GitHub Project-C repo and created v1.0.0 release.",
+  "taskDescription": "Modify Durango Wild Lands APK for private server use by updating package/app names and resolving installation errors.",
+  "currentStatus": "Patched APK (v50201) built, signed, verified, and uploaded to GitHub. Local copies in /sdcard/Documents.",
+  "keyDecisions": [
+    "Decision: Recompile classes.dex from Smali — Reason: Resolved critical 'cannot parse package' error caused by hardcoded package references in DEX code mismatching manifest.",
+    "Decision: Use debug.keystore for signing — Reason: Easiest way to provide a valid signature for a modified APK in this environment.",
+    "Decision: Update resources.arsc via Python script — Reason: Injected ProjectCompy name into binary resource table where aapt2 failed."
+  ],
+  "userContribution": null,
+  "userDecisions": [],
+  "failedApproaches": [
+    "Approach: Binary AXML padding patch → Result: Manifest corruption/size mismatch → Lesson: Use valid XML manifest and re-encode/inject.",
+    "Approach: APK build without DEX update → Result: Parse error on install → Lesson: DEX references must match manifest package name."
+  ],
+  "blockers": null,
+  "modifiedFiles": [
+    "mod_project/Durango.Wild.Lands.Patched.v50201.apk: Final modified APK",
+    "mod_project/README_PATCHED.txt: Patch info documentation",
+    "decoded_project/AndroidManifest.xml: Updated manifest with package and version info"
+  ],
+  "implicitRules": [],
+  "nextSteps": [
+    "Test installation on physical device.",
+    "Check for in-game connection issues.",
+    "Monitor GitHub repo for feedback."
+  ],
+  "keywords": []
+}

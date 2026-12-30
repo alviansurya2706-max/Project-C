@@ -1,0 +1,27 @@
+{
+  "version": "2.0.2",
+  "launcher_url": "https://github.com/SoloCode228/Durango-OffServer-Client/releases/download/android-launcher-v1.0.0/DurangoLauncher.exe",
+  "launcher_sha256": "099c964ae15869ff516c33ac5fb94d7299180a369044e475925f1ed57631a3ea",
+  "launcher_size": 48884222,
+  "application_id": "com.compy.project",
+  "client_version": "5.2.1",
+  "min_sdk": 26,
+  "architecture": "arm64-v8a",
+  "server_configuration": {
+    "gateway_port": 8190,
+    "game_port": 8191,
+    "use_custom_server": true,
+    "custom_server_host": "10.0.0.1"  // Ganti dengan IP server komputer
+  },
+  "authentication": {
+    "account_key_format": "alphanumeric_with_underscore",
+    "example_key": "compy-local-dev",
+    "description": "Gunakan account_id yang sesuai format saat login melalui /sessions"
+  },
+  "features": {
+    "asset_bundles": true,
+    "admin_api": true,
+    "server_list": false,
+    "custom_server_discovery": true
+  }
+}
