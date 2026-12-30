@@ -1,0 +1,10 @@
+*.apk
+*.idsig
+*.keystore
+decoded_project/
+extracted_*/
+firebase*.log
+firestore*.log
+patch_firebase.py
+private_server_plan.md
+tools/
